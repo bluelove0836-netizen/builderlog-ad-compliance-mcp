@@ -1,0 +1,53 @@
+{
+  "name": "builderlog-ad-compliance-mcp",
+  "version": "1.0.0",
+  "description": "Standalone zero-dependency MCP server and CLI for deterministic ad compliance preflight checks (US FTC, UK ASA, AU ACCC, CA Ad Standards, EU DE/SE DSA, TikTok Shop) with 3 safe rewrite suggestions.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://builderlog.net/en/ftc-check/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bluelove0836-netizen/builderlog-ad-compliance-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bluelove0836-netizen/builderlog-ad-compliance-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "ad-compliance",
+    "ftc",
+    "asa",
+    "accc",
+    "ad-standards-canada",
+    "eu-dsa",
+    "tiktok-shop",
+    "shopify",
+    "ecommerce"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "builderlog-ad-compliance-mcp": "./src/server.js",
+    "ad-compliance-check": "./src/cli.js"
+  },
+  "main": "./src/checker.js",
+  "exports": {
+    ".": "./src/checker.js",
+    "./rules": "./src/rules.js"
+  },
+  "scripts": {
+    "start": "node ./src/server.js",
+    "cli": "node ./src/cli.js",
+    "test": "node --test ./test/checker.test.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "glama.json",
+    "smithery.yaml"
+  ]
+}
